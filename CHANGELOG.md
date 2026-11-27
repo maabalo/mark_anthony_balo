@@ -2,6 +2,12 @@
 
 Updates to this project, newest first. Older entries come from the Git history (commit hash in brackets).
 
+## 2026-11-28
+### Changed
+- Projects: Folio, Vitae, Chroma and Tessera are replaced by one **Atrium** card in "More projects" (Atrium combines
+  them with a new time calculator, Hora): https://maabalo.github.io/atrium/. "More projects" is now Distill and Atrium;
+  their web addresses line up along the bottom of the cards. Save as PDF still fits on 2 pages. (not pushed yet)
+
 ## 2026-11-16
 ### Changed
 - Projects: **Distill** moved from the featured cards to the top of "More projects" (text card, like the others there); its screenshot `distill.jpg` is removed. Featured now: Tentorium, LifeOps, Atlas. (05b0115)

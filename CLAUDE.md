@@ -23,7 +23,8 @@ Read this first when working here. Update it whenever the process, a decision or
 - Education dates are correct as shown (BS 2015–2016).
 - Tentorium (renamed from Next Camp, 2026-11-13; live at tentorium.vercel.app) is a "**web app**", not an "app". Projects were built with Claude as coding partner (footer says so).
 - Tentorium's screenshot (`assets/images/tentorium.jpg`, 1200 × 750, day look) shows its About page because permission for some campsite photos is unconfirmed. `preview.jpg` (1200 × 630, top of this page) shows the card too: remake both if the card changes.
-- Featured cards (user's choice, 2026-11-16): Tentorium, LifeOps, Atlas. Distill is first in "More projects" (no screenshot).
+- Featured cards (user's choice, 2026-11-16): Tentorium, LifeOps, Atlas. "More projects" (2026-11-28): Distill and
+  Atrium (Atrium replaces the separate Folio, Vitae, Chroma and Tessera cards; it links to maabalo.github.io/atrium).
 - LifeOps (2026-11-16) is the second featured card, after Tentorium (user's choice); it links to the public repo github.com/maabalo/lifeops (no live site: it runs on your own computer). Its screenshot (`assets/images/lifeops.jpg`) uses sample data only: never a screenshot of real LifeOps data.
 - Certifications: Power Apps and Microsoft 365 courses merged; "Thriving Mind" removed (can be restored).
 

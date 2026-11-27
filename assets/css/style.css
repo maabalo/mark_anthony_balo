@@ -635,6 +635,12 @@ ol {
   font: 12px var(--font-mono);
 }
 
+/* "More projects" cards sit side by side: the description takes the spare height, so every web address lines
+   up along the bottom even when one description is a line longer */
+.projects--more .project {
+  grid-template-rows: auto 1fr auto;
+}
+
 .certs {
   display: grid;
   gap: 10px;
